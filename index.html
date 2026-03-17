@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PRATAMA MUSIK BUMIAYU</title>
+<link rel="stylesheet" href="style.css">
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+</head>
+
+<body>
+
+<nav>
+
+<h2>PRATAMA MUSIK BUMIAYU</h2>
+
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="produk.html">Produk</a></li>
+<li><a href="#testimoni">Testimoni</a></li>
+<li><a href="#kontak">Kontak</a></li>
+</ul>
+
+</nav>
+
+
+<section class="hero">
+
+<div class="hero-text">
+
+<h1>Produk Berkualitas Harga Terbaik</h1>
+
+<p>Dapatkan produk terbaik dengan promo spesial hari ini.</p>
+
+<a class="btn" href="produk.html">Lihat Produk</a>
+
+</div>
+
+</section>
+
+
+<section class="features">
+
+<h2>Kenapa Memilih Kami</h2>
+
+<div class="feature-box">
+
+<div class="feature">
+<h3>Kualitas Premium</h3>
+<p>Produk dibuat dengan standar terbaik.</p>
+</div>
+
+<div class="feature">
+<h3>Harga Terjangkau</h3>
+<p>Harga bersahabat untuk semua.</p>
+</div>
+
+<div class="feature">
+<h3>Pengiriman Cepat</h3>
+<p>Pengiriman cepat ke seluruh Indonesia.</p>
+</div>
+
+</div>
+
+<section id="testimoni" class="testimoni">
+
+<h2>Apa Kata Pelanggan</h2>
+
+<div class="testimonial-slider">
+
+<div class="testi active">
+<p>"Produknya bagus banget!"</p>
+<strong>- Andi</strong>
+</div>
+
+<div class="testi">
+<p>"Pengiriman cepat dan aman."</p>
+<strong>- Sari</strong>
+</div>
+
+<div class="testi">
+<p>"Harga murah kualitas mantap."</p>
+<strong>- Budi</strong>
+</div>
+
+</div>
+
+</section>
+
+
+<section id="kontak" class="contact">
+
+<h2>Hubungi Kami</h2>
+
+<form id="waForm">
+
+<input type="text" id="nama" placeholder="Nama" required>
+
+<textarea id="pesan" rows="5" placeholder="Pesan" required></textarea>
+
+<button type="submit" class="btn">Kirim</button>
+
+</form>
+
+</section>
+
+<p>Tersedia untuk pembelian resmi melalui SIPLah:</p>
+<a href="https://siplah.tokoladang.co.id/official-store/pratama-musik-bumiayu.64768" target="_blank" class="btn-siplah">
+  🛒 Beli di SIPLah
+</a>
+
+<!--ARTIKEL-->
+<style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #f5f7fa;
+      margin: 0;
+      padding: 0;
+    }
+
+    h1 {
+      text-align: center;
+      margin: 40px 0 20px;
+      color: #1e3a5f;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 25px;
+      padding: 20px;
+    }
+
+    .card {
+      width: 320px;
+      background: white;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 6px 18px rgba(0,0,0,0.1);
+      transition: 0.3s;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 180px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .kategori {
+      font-size: 12px;
+      color: #777;
+      margin-bottom: 8px;
+    }
+
+    .card h3 {
+      font-size: 18px;
+      margin: 0 0 10px;
+      color: #222;
+    }
+
+    .card a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .btn {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 12px;
+      background: #1976d2;
+      color: white;
+      border-radius: 6px;
+      font-size: 14px;
+    }
+
+    .btn:hover {
+      background: #0d47a1;
+    }
+  </style>
+</head>
+<body>
+
+  <h1>Berita Terbaru</h1>
+
+  <div class="container">
+
+    <!-- ARTIKEL 1 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200" alt="gambar">
+      <div class="card-content">
+        <div class="kategori">Berita</div>
+        <h3>Artikel 1</h3>
+            <button class="btn" onclick="showUnderDev()">
+                Baca Selengkapnya
+            </button>
+      </div>
+    </div>
+
+    <!-- ARTIKEL 2 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200" alt="gambar">
+      <div class="card-content">
+        <div class="kategori">Informasi</div>
+        <h3>Artikel 2</h3>
+            <button class="btn" onclick="showUnderDev()">
+                Baca Selengkapnya
+            </button>
+      </div>
+    </div>
+
+    <!-- ARTIKEL 3 -->
+    <div class="card">
+      <img src="https://via.placeholder.com/400x200" alt="gambar">
+      <div class="card-content">
+        <div class="kategori">Berita</div>
+        <h3>Artikel 3</h3>
+            <button class="btn" onclick="showUnderDev()">
+                Baca Selengkapnya
+            </button>
+      </div>
+    </div>
+
+  </div>
+
+<footer>
+
+    <div class="footer-container">
+
+<div class="footer-info">
+<h3>PRATAMA MUSIK BUMIAYU</h3>
+<p>Alamat: Dk, Krajan Lor, Kaliwadas, Bumiayu, Brebes.</p>
+<p>Email: agussutikno87784@gmail.com</p>
+<p>Telp: 082211427744</p>
+</div>
+
+<div class="footer-map">
+
+<iframe
+src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3957.8091087802604!2d108.98515309999999!3d-7.262553400000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e6f8592a27f5319%3A0x9ed9b54119d42e9d!2sPratama%20Drumbands%20Bumiayu!5e0!3m2!1sid!2sid!4v1773331303546!5m2!1sid!2sid"
+width="100%"
+height="200"
+style="border:0;"
+allowfullscreen=""
+loading="lazy">
+</iframe>
+
+</div>
+
+</div>
+
+<p>© 2026 PRATAMA MUSIK BUMIAYU</p>
+
+</footer>
+
+</body>
+
+<script>
+
+let index = 0;
+const testimonials = document.querySelectorAll(".testi");
+
+function showTestimonial(){
+
+testimonials.forEach(t=>{
+t.classList.remove("active");
+});
+
+index++;
+
+if(index > testimonials.length){
+index = 1;
+}
+
+testimonials[index-1].classList.add("active");
+
+}
+
+setInterval(showTestimonial,3000);
+
+</script>
+
+<script>
+
+document.getElementById("waForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+let nama = document.getElementById("nama").value;
+let pesan = document.getElementById("pesan").value;
+
+let text = "Halo, saya " + nama + ". " + pesan;
+
+let url = "https://wa.me/6282211427744?text=" + encodeURIComponent(text);
+
+window.open(url, "_blank");
+
+});
+
+</script>
+
+<script>
+    function showUnderDev() {
+    Swal.fire({
+        title: 'Mohon Maaf!',
+        text: 'Berita Belum Tersedia.',
+        icon: 'info',
+        confirmButtonText: 'Tutup',
+        confirmButtonColor: '#7091ff' // Warna biru sesuai tombol kamu
+    });
+}
+</script>
+
+<script>
+    function showUnderDev {
+    // 1. Cari menu yang berada satu kotak dengan tombol yang diklik
+    var currentMenu = element.nextElementSibling;
+    
+
+    // 2. Tutup semua dropdown lain yang mungkin sedang terbuka
+    var allMenus = document.querySelectorAll('.dropdown-content');
+    allMenus.forEach(function(menu) {
+        if (menu !== currentMenu) {
+            menu.classList.remove('show');
+        }
+    });
+
+    // 3. Munculkan/sembunyikan menu yang diklik saja
+    currentMenu.classList.toggle('show');
+}
+
+// Menutup dropdown jika klik di luar area produk
+window.onclick = function(event) {
+    if (!event.target.matches('.btn-pilih')) {
+        var dropdowns = document.getElementsByClassName("dropdown-content");
+        for (var i = 0; i < dropdowns.length; i++) {
+            dropdowns[i].classList.remove('show');
+        }
+    }
+}
+</script>
+
+</html>

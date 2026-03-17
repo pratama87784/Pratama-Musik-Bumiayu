@@ -1,0 +1,433 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f7f9fc;
+color:#333;
+line-height:1.6;
+}
+
+/* NAVBAR */
+
+nav{
+position:sticky;
+top:0;
+background:white;
+display:flex;
+flex-wrap: wrap;
+justify-content:space-between;
+align-items:center;
+padding:15px 8%;
+box-shadow:0 2px 10px rgba(0,0,0,0.05);
+z-index:100;
+}
+
+nav h2{
+color:#6c8cff;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav ul li a{
+text-decoration:none;
+color:#444;
+font-weight:500;
+}
+
+/* HERO */
+
+.hero{
+height:90vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:20px;
+}
+
+.hero h1{
+font-size:40px;
+margin-bottom:15px;
+}
+
+.hero p{
+margin-bottom:20px;
+color:#666;
+}
+
+/* BUTTON */
+
+.btn{
+display:inline-block;
+padding:12px 25px;
+background:#6c8cff;
+color:white;
+border-radius:30px;
+text-decoration:none;
+border:none;
+cursor:pointer;
+}
+
+/* FEATURES */
+
+.features{
+padding:80px 10%;
+text-align:center;
+}
+
+.features h2{
+margin-bottom:40px;
+}
+
+.feature-box{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.feature{
+background:white;
+padding:25px;
+border-radius:10px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+/* PRODUCTS */
+
+.products{
+padding:80px 10%;
+text-align:center;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.product{
+background:white;
+border-radius:10px;
+padding:20px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+}
+
+.product img{
+width:100%;
+border-radius:10px;
+margin-bottom:10px;
+}
+
+/* Container utama untuk dropdown */
+.custom-dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Style tombol utama */
+.btn-pilih {
+    background-color: #7091ff; /* Warna biru sesuai gambar kamu */
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 20px;
+    cursor: pointer;
+    font-weight: 500;
+    transition: background 0.3s;
+}
+
+.btn-pilih:hover {
+    background-color: #5a7be0;
+}
+
+/* Menu pilihan yang disembunyikan */
+.dropdown-content {
+    display: none; /* Sembunyi secara default */
+    position: absolute;
+    background-color: #ffffff;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px 0px rgba(0,0,0,0.1); /* Efek bayangan profesional */
+    z-index: 1;
+    list-style: none;
+    padding: 8px 0;
+    margin: 5px 0 0 0;
+    border-radius: 8px;
+    border: 1px solid #eee;
+    text-align: left;
+}
+
+/* Link di dalam menu */
+.dropdown-content li a {
+    color: #333;
+    padding: 10px 16px;
+    text-decoration: none;
+    display: block;
+    font-size: 14px;
+}
+
+/* Efek hover pada pilihan */
+.dropdown-content li a:hover {
+    background-color: #f1f4ff;
+    color: #7091ff;
+}
+
+/* Class untuk memunculkan menu */
+.show {
+    display: block !important;
+}
+
+/* TESTIMONI */
+
+.testimoni{
+padding:80px 10%;
+background:#eef2ff;
+text-align:center;
+}
+
+.testimonial-slider{
+position:relative;
+max-width:600px;
+margin:auto;
+}
+
+.testi{
+background:white;
+padding:40px;
+border-radius:12px;
+box-shadow:0 10px 25px rgba(0,0,0,0.08);
+text-align:center;
+display:none;
+font-size:18px;
+}
+
+.testi.active{
+display:block;
+animation:fade 0.6s;
+}
+
+@keyframes fade{
+from{opacity:0;}
+to{opacity:1;}
+}
+
+.testi-grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:20px;
+margin-top:30px;
+}
+
+.testi{
+background:white;
+padding:20px;
+border-radius:10px;
+}
+
+/* KONTAK */
+
+.contact{
+padding:80px 10%;
+text-align:center;
+}
+
+form{
+max-width:500px;
+margin:auto;
+display:flex;
+flex-direction:column;
+gap:15px;
+}
+
+input,textarea{
+padding:12px;
+border:1px solid #ddd;
+border-radius:8px;
+}
+
+.btn-siplah {
+  display: inline-block;
+  padding: 12px 20px;
+  background-color: #2e7d32;
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 600;
+  border-radius: 8px;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+.btn-siplah:hover {
+  background-color: #1b5e20;
+  transform: translateY(-2px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+.btn-siplah:active {
+  transform: translateY(0);
+  box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+}
+
+/* FOOTER */
+
+footer{
+text-align:center;
+padding:20px;
+background:white;
+margin-top:40px;
+color:#777;
+}
+
+.footer-container{
+display:flex;
+flex-wrap:wrap;
+gap:40px;
+justify-content:space-between;
+align-items:flex-start;
+}
+
+.footer-info{
+max-width:300px;
+}
+
+.footer-map{
+flex:1;
+min-width:250px;
+}
+
+.footer-map iframe{
+border-radius:10px;
+}
+
+.copyright{
+text-align:center;
+margin-top:30px;
+color:#777;
+}
+
+.product-grid{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:30px;
+margin-top:40px;
+}
+
+.products-page h1{
+text-align:center;
+margin-bottom:50px;
+}
+
+.product{
+background:white;
+border-radius:12px;
+padding:25px;
+box-shadow:0 5px 20px rgba(0,0,0,0.05);
+transition:all 0.3s ease;
+cursor:pointer;
+}
+
+.product:hover{
+transform:translateY(-8px);
+box-shadow:0 15px 30px rgba(0,0,0,0.12);
+}
+
+.popup{
+display:none;
+position:fixed;
+top:0;
+left:0;
+width:100%;
+height:100%;
+background:rgba(0,0,0,0.5);
+justify-content:center;
+align-items:center;
+z-index:200;
+}
+
+.popup-content{
+background:white;
+padding:40px;
+border-radius:12px;
+width:350px;
+text-align:center;
+position:relative;
+}
+
+.close{
+position:absolute;
+right:15px;
+top:10px;
+font-size:22px;
+cursor:pointer;
+}
+
+/* 1. Reset dasar */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* 2. Biar layout tidak keluar layar */
+html, body {
+  width: 100%;
+  overflow-x: hidden; /* cegah geser ke samping */
+}
+
+/* 3. Semua gambar & media aman */
+img, video {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* 4. Semua container fleksibel */
+.container, 
+.products-page, 
+.product-grid, 
+.features {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 10px;
+}
+
+/* 5. Flex wajib wrap */
+.flex,
+.product-container,
+.row {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+/* 6. Card responsif */
+.card {
+  flex: 1 1 250px;
+  max-width: 300px;
+}
+
+.products-container {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+}
+
+@media (max-width: 768px) {
+  .product-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 480px) {
+  .product-grid {
+    grid-template-columns: 1fr;
+  }
+}
